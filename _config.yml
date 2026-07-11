@@ -1,0 +1,22 @@
+title: Merge Legion 정책
+description: Merge Legion 앱의 개인정보처리방침 및 정책 문서
+author: indieh2j
+email: indieh2j@gmail.com
+
+# Build settings
+theme: minima
+markdown: kramdown
+permalink: /:title/
+
+# Locale
+lang: ko-KR
+
+# Files to include/exclude
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
